@@ -1,0 +1,7 @@
+{
+    "include": ["."],
+    "exclude": [".venv", ".data", ".out"],
+    "pythonVersion": "3.13",
+    "typeCheckingMode": "strict",
+    "reportMissingImports": true
+}

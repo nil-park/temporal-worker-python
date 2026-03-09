@@ -1,0 +1,6 @@
+# Temporal dynamic configuration
+# https://docs.temporal.io/references/dynamic-configuration
+frontend.WorkerHeartbeatsEnabled:
+  - value: true
+frontend.ListWorkersEnabled:
+  - value: true
